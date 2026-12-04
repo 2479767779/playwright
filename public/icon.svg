@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <!-- AI 评论助手 图标源文件（定稿于 Pencil 画布，2026-10-20 用户设计版）
        概念：对话气泡（评论）+ 大对勾（达标检测）
-       主色取自界面 --accent: #2563EB
+       主色取自界面 accent: #2563EB
        修改后运行 node .probe/make-icon.js 重新生成 public/icon.ico
        小尺寸（16/24px）由该脚本自动加粗对勾并去掉投影。 -->
   <defs>
